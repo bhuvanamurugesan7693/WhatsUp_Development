@@ -13,3 +13,7 @@ Author: Bhuvana
 5. Hiding last seen implemented
 
 6. Hiding image
+
+7. Adding the audio call feature
+
+8. Adding the video call feature
