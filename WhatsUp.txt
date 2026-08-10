@@ -11,3 +11,5 @@ Author: Bhuvana
 4. Attachments (Image, Audio, Video) code
 
 5. Hiding last seen implemented
+
+6. Hiding image
